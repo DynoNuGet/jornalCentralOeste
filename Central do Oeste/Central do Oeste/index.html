@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Central do Oeste</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header-home">
+        <h1>Central do Oeste</h1>
+    </header>
+
+    <nav class="navbar">
+        <ul>
+            <li><a href="#">Início</a></li>
+            <li><a href="cultura.html">Cultura</a></li>
+            <li><a href="girias.html">Gírias</a></li>
+            <li><a href="comida.html">Receitas</a></li>
+            <li><a href="quadrinho.html">Quadrinhos</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section class="secao-clima">
+            <button id="btnAnterior" class="seta-clima">
+                ❮
+            </button>
+            <div id="climaAtual" class="card-clima"></div>
+            <button id="btnProximo" class="seta-clima">
+                ❯
+            </button>
+
+        </section>
+
+        <section class="secao-noticia">
+            <div class="imagem-noticia">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIPB5t4tfwfNrSYRmcjpnmpMh4J0hcygyAU9vRZ7mp3jV65j5nxl6-YCg&s=10">
+            </div>
+
+            <div class="conteudo-noticia">
+                <span class="categoria">
+                    Sociologia
+                </span>
+
+                <h1>Conheça a cultura do Centro-Oeste</h1>
+                <p class="autor">
+                    Arthur Silva • 01/01/2026
+                </p>
+                <p>
+                    Descubra as tradições, costumes e curiosidades da região Centro-Oeste brasileira.
+                </p>
+
+                <button id="btnMateriaPrincipal">Ler Matéria</button>
+            </div>
+        </section>
+
+        <div class="titulo-secao">
+        </div>
+
+        <section class="secao-maisNoticias">
+
+            <h2>Últimas Notícias</h2>
+
+            <div id="listaNoticias" class="lista-noticias"></div>
+
+        </section>
+
+        <section class="secao-autores">
+            <h2>Nossos Autores</h2>
+
+            <div class="autores-grid">
+                <div class="autor-card">
+                    <img src="../Images/Perfil.png">
+                    <h3>Anderson Julião</h3>
+                    <p>18 artigos</p>
+                </div>
+
+                <div class="autor-card">
+                    <img src="../Images/Perfil.png">
+                    <h3>Arthur Silva</h3>
+                    <p>12 artigos</p>
+                </div>
+
+                <div class="autor-card">
+                    <img src="../Images/Perfil.png">
+                    <h3>Davi Nathan</h3>
+                    <p>8 artigos</p>
+                </div>
+
+                <div class="autor-card">
+                    <img src="../Images/Perfil.png">
+                    <h3>Diego Ernesto</h3>
+                    <p>8 artigos</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+
+        <h2>Central do Oeste</h2>
+        <p>
+            "O conhecimento é a luz que dissipa as sombras da ignorância."
+        </p>
+
+        <div class="footer-contato">
+            <p>site@centrooeste.com</p>
+        </div>
+    </footer>
+    <script type="module" src="script.js"></script>
+</body>
+</html>

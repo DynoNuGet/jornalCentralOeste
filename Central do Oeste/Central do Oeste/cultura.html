@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Cultura - Central do Oeste</title>
+</head>
+<body>
+
+    <header class="header-pagina">
+        <h1>Central do Oeste</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="cultura.html">Cultura</a></li>
+                <li><a href="girias.html">Gírias</a></li>
+                <li><a href="comida.html">Receitas</a></li>
+                <li><a href="quadrinho.html">Quadrinhos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="banner-cultura">
+            <img src="https://www.expedia.com.br/stories/wp-content/uploads/2021/11/catedral-metropolitana-de-brasilia.jpg">
+
+            <div class="banner-overlay">
+                <h1>
+                    Conheça a Cultura do Centro-Oeste
+                </h1>
+            </div>
+        </section>
+
+        <section class="intro-cultura">
+            <h2>Cultura tradicional na raiz</h2>
+
+            <p>
+                O Centro-Oeste brasileiro possui uma cultura rica,
+                influenciada pelos povos indígenas, sertanejos,
+                pantaneiros e migrantes vindos de várias regiões
+                do país.
+            </p>
+
+            <p>
+                Sua culinária, linguagem, festas populares e
+                manifestações artísticas ajudam a construir uma
+                identidade única para a região.
+            </p>
+        </section>
+
+        <section class="secao-comidas">
+            <h2>Comidas Típicas</h2>
+
+            <div class="cards-cultura">
+
+                <div class="card-cultura">
+                    <img src="https://cdn.casaeculinaria.com/wp-content/uploads/2024/01/30094922/Arroz-com-pequi.webp" style="cursor: default"
+                        onclick='abrirPopup("Arroz com Pequi","Ingredientes:<br><br>• 2 xícaras de arroz <br>• 6 pequis <br>• 2 dentes de alho <br>• 1 cebola picada <br>• Sal a gosto <br><br>Modo de preparo:<br><br>1. Refogue a cebola e o alho em uma panela com óleo. <br>2. Acrescente o pequi e mexa por alguns minutos. <br>3. Adicione o arroz e misture bem. <br>4. Coloque água suficiente para cozinhar. <br>5. Cozinhe até o arroz secar e ficar macio.")'>
+
+                    <h3>Arroz com Pequi</h3>
+                </div>
+
+                <div class="card-cultura">
+                    <img src="https://pilotandofogao.com.br/wp-content/uploads/2024/10/Galinhada-simples.jpg" style="cursor: default"
+                        onclick='abrirPopup("Galinhada","Ingredientes:<br><br>• 1 kg de frango em pedaços <br>• 2 xícaras de arroz <br>• 1 cebola <br>• 3 dentes de alho <br>• Cheiro-verde <br>• Sal a gosto <br><br>Modo de preparo:<br><br>1. Tempere o frango com alho e sal. <br>2. Doure o frango em uma panela. <br>3. Acrescente cebola e arroz. <br>4. Adicione água quente. <br>5. Cozinhe até o arroz ficar pronto. <br>6. Finalize com cheiro-verde.")'>
+
+                    <h3>Galinhada</h3>
+                </div>
+
+                <div class="card-cultura">
+                    <img src="https://receitasgalo.com.br/images/receitas/138/galo-imagem-receitas-mojica-de-pintado-share.jpg" style="cursor: default"
+                        onclick='abrirPopup("Mojica de Pintado","Ingredientes:<br><br>• 1 kg de pintado em pedaços <br>• 500 g de mandioca <br>• 1 cebola <br>• 2 tomates <br>• Alho <br>• Sal a gosto <br><br>Modo de preparo:<br><br>1. Refogue alho, cebola e tomate. <br>2. Acrescente o peixe e cozinhe por alguns minutos. <br>3. Adicione a mandioca e água suficiente. <br>4. Cozinhe até a mandioca desmanchar parcialmente. <br>5. Sirva quente.")'>
+
+                    <h3>Mojica de Pintado</h3>
+                </div>
+            </div>
+            <button onclick="window.location.href='comida.html'" class="botao-comidas">Conheça mais</button>
+        </section>
+
+        <section class="secao-girias">
+            <h2>Gírias Populares</h2>
+
+            <div class="cards-cultura">
+                <div class="card-cultura">
+                    <h3>Arreda</h3>
+                    <p>
+                        Afaste-se ou saia do lugar.
+                    </p>
+                </div>
+
+                <div class="card-cultura">
+                    <h3>Catira</h3>
+                    <p>
+                        Troca ou negociação.
+                    </p>
+                </div>
+
+                <div class="card-cultura">
+                    <h3>Pegar no Pé</h3>
+                    <p>
+                        Insistir ou incomodar alguém.
+                    </p>
+                </div>
+            </div>
+            <button onclick="window.location.href='girias.html'" class="botao-girias">Conheça mais</button>
+        </section>
+
+        <section class="secao-tirinhas">
+            <h2>Conheça a Turminha do Centro-Oeste</h2>
+
+            <div class="tirinhas-grid">
+                <img src="../Images/CapaJaguar.jpeg">
+                <img src="../Images/Capa2.jpeg">
+                <img src="../Images/Capa3.jpeg">
+            </div>
+            <button onclick="window.location.href='quadrinho.html'" class="botao-tirinhas">Conheça mais</button>
+        </section>
+
+    </main>
+
+    <footer>
+        <h2>Central do Oeste</h2>
+        <p>
+            "O conhecimento é a luz que dissipa as sombras da ignorância."
+        </p>
+
+        <div class="footer-contato">
+            <p>site@centrooeste.com</p>
+        </div>
+    </footer>
+
+</body>
+</html>
